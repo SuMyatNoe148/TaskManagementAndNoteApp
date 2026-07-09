@@ -182,6 +182,7 @@ Update SQL Server connection string.
 
 Run:
 Update-Database
+
 6. Run Application
 
 Build and start the application.
