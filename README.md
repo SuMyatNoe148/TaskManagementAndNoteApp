@@ -7,7 +7,7 @@ This application helps users efficiently manage daily tasks by allowing them to 
 ---
 
 # Project Overview
-Task Management & Note App is a Windows desktop application designed to organize personal tasks and improve productivity.
+Task Management & Note App is a Windows desktop application designed to organize personal tasks and note to improve productivity.
 
 Users can:
 - Create new tasks
@@ -16,6 +16,10 @@ Users can:
 - Delete tasks
 - Manage task descriptions
 - Track task due dates
+- View Note
+- Add New Note
+- Edit Note
+- Delete Note
 
 The project is developed using Clean Architecture principles to achieve better separation of concerns, maintainability, and scalability.
 
@@ -33,6 +37,12 @@ The project is developed using Clean Architecture principles to achieve better s
 - Set and track due dates
 - Store task descriptions
 
+## Note Management
+- View Note
+- Create new notes
+- Edit existion notes
+- Delete notes
+
 ## User Interface
 
 - Windows Forms desktop application
@@ -46,36 +56,6 @@ The project is developed using Clean Architecture principles to achieve better s
 - Entity Framework Core ORM
 - Code First Migration
 - Repository Pattern implementation
-
-# Project Architecture
-
-The application follows **Clean Architecture** with a layered structure:
-
-
-TaskManagement_NoteApp
-│
-├── TaskManagement_NoteApp.Domain
-│ │
-│ ├── Entities
-│ └── Interfaces
-│
-├── TaskManagement_NoteApp.Application
-│ │
-│ └── Services
-│
-├── TaskManagement_NoteApp.Infrastructure
-│ │
-│ ├── Data
-│ └── Repositories
-│
-└── TaskManagement_NoteApp.Forms
-│
-├── MainForm
-├── TaskForm
-└── UI Components
-
-
----
 
 #  Layer Responsibilities
 
@@ -167,7 +147,7 @@ Then update database:
 Update-Database
 How to Run The Project
 1. Clone Repository
-git clone <your-github-repository-url>
+git clone <https://github.com/SuMyatNoe148/TaskManagementAndNoteApp/>
 2. Open Solution
 
 Open:
